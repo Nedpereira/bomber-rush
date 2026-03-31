@@ -1,0 +1,20 @@
+{
+  "name": "bomber-rush",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "tailwindcss": "^4.2.2",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.2"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0",
+    "lucide": "^1.7.0"
+  }
+}

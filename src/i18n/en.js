@@ -1,0 +1,105 @@
+const en = {
+  htmlLang: "en",
+  rankingTitle: "Global top 10",
+  rankingSubtitleCloud: "Best cloud times from all players.",
+  rankingSubtitleNoFirebase:
+    "Set up Firebase in .env to load the global top 10.",
+  rankingEmpty: "No scores yet. Play and save to the cloud.",
+  rankingItemAria: ({ pos, name, stage, timeStr }) =>
+    `${pos}: ${name}, stage ${stage}, ${timeStr}`,
+  rankingMeta: ({ stage, timeStr }) => `${stage} · ${timeStr}`,
+  boardToastLast: "Door open! Go there to finish the campaign.",
+  boardToastNext: ({ nextStage }) => `Door open! Go there for stage ${nextStage}.`,
+  endScoreDetail: ({ stage1, timeStr }) =>
+    `Reached stage: ${stage1}\nTime: ${timeStr}`,
+  endWinTitle: "Campaign completed!",
+  endWinMsg: ({ stageCount, timeStr }) =>
+    `You completed all ${stageCount} stages in ${timeStr}.`,
+  endLoseTitle: "Game over",
+  endLoseMinStage: ({ minStage }) =>
+    `Good luck next time. From stage ${minStage} onward, you can save your run to the cloud ranking.`,
+  endLoseNoFirebase:
+    "Good luck next time. Set up Firebase in .env to save to ranking.",
+  endLoseDefault: "Good luck on your next try.",
+  profanityError: "This name is not allowed.",
+  firebaseNotConfigured: "Firebase not configured (.env).",
+  saveErrorDefault: "Could not save. Please try again later.",
+  saveErrorUnavailable: "Service or network unavailable. Try again.",
+  saveOk: "Saved to cloud.",
+  installNudgeTitle: "Install app",
+  installNudgeMsgAndroid: "Get quick access from your home screen.",
+  installNudgeMsgIos: "Add to Home Screen to open it like an app.",
+  installDesktopManualHint:
+    "If the prompt does not open, use your browser menu and choose Install app.",
+  installIosTitle: "Install on iPhone",
+  installIosStep1: "1. Tap Share in Safari.",
+  installIosStep2: "2. Tap Add to Home Screen.",
+  text: {
+    "txt-hud-stage-label": "Stage",
+    "txt-hud-time-label": "Time",
+    "txt-hud-range-label": "Range",
+    "txt-hud-bombs-label": "Bombs",
+    "txt-hud-bombs-max-tag": "max",
+    "txt-hud-bombs-ground-tag": "live",
+    "txt-btn-home": "Home",
+    "txt-btn-restart": "Restart",
+    "txt-menu-desc": "Clear the map, enter the portal. 20 fast-paced stages.",
+    "txt-btn-play-menu": "Play",
+    "txt-btn-howto-open": "How to play",
+    "txt-btn-ranking-open": "Global top 10",
+    "txt-btn-options-open": "Options",
+    "txt-btn-install-app": "Install app",
+    "txt-credits-label": "Developed by",
+    "txt-btn-score-decline": "Not now",
+    "txt-btn-score-accept": "Save to ranking",
+    "txt-score-name-label": "Ranking name",
+    "txt-btn-score-commit": "Save",
+    "txt-btn-end-home": "Home",
+    "txt-btn-play-again": "Play again",
+    "txt-btn-home-touch": "Home",
+    "txt-btn-restart-touch": "Restart",
+    "howto-title": "How to play",
+    "txt-howto-lead":
+      "Use bombs to break crates. Step away before the blast. Defeat enemies. When you're the only one left, the door opens. Enter it to reach the next stage.",
+    "txt-howto-desktop-title": "On desktop",
+    "txt-howto-desktop-move":
+      "Move: arrow keys or <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>",
+    "txt-howto-desktop-bomb": "Drop bomb: <kbd>Space</kbd>",
+    "txt-howto-mobile-title": "On phone or tablet",
+    "txt-howto-mobile-move":
+      "Move: tap the d-pad below the board in the direction you want.",
+    "txt-howto-mobile-bomb": "Bomb: round button on the side.",
+    "txt-howto-map-title": "On the map",
+    "txt-howto-map-you":
+      '<span class="leg-swatch leg-you" aria-hidden="true"></span> You (cyan)',
+    "txt-howto-map-enemy":
+      '<span class="leg-swatch leg-mob" aria-hidden="true"></span> Enemy (pink)',
+    "txt-howto-map-door": "Door: enter when it opens",
+    "txt-howto-map-bomb": "Bomb on floor: stay away before explosion",
+    "txt-howto-map-range":
+      '<span class="leg-swatch leg-pu-r" aria-hidden="true"></span> Purple: longer blast range',
+    "txt-howto-map-bombs": "Yellow: more bombs at the same time",
+    "txt-btn-howto-close": "Close",
+    "txt-btn-ranking-close": "Close",
+    "options-dialog-title": "Options",
+    "txt-options-language-label": "Language",
+    "txt-btn-options-close": "Close",
+    "txt-install-nudge-action": "Install",
+    "txt-install-nudge-close": "Not now",
+    "txt-install-ios-close": "Close",
+  },
+  placeholders: { "score-name-input": "Your name" },
+  titles: {
+    "txt-hud-bombs-label": "Max = bombs at the same time. Live = currently placed.",
+  },
+  aria: {
+    "btn-home": "Home",
+    "btn-restart": "Restart",
+    "btn-home-touch": "Home",
+    "btn-restart-touch": "Restart",
+    "touch-bomb": "Drop bomb",
+    "language-select": "Language",
+  },
+};
+
+export default en;

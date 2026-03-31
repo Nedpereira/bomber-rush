@@ -1,0 +1,19 @@
+{
+  "source": "Craftpix free slime mobs pixel art top-down (subset: walk + shadow)",
+  "tileSizePx": 16,
+  "sheetColumns": 32,
+  "walk": {
+    "file": "walk.png",
+    "frameDurationMs": 150,
+    "framesPerDirection": 8,
+    "directionStrideInTiles": 4,
+    "facingTileStarts": {
+      "down": 0,
+      "right": 1,
+      "left": 2,
+      "up": 3
+    },
+    "tileIdFormula": "facingStart + 4 * frameIndex (all in first row strip 0..31; pack uses Tiled SlimeN_Walk_with_shadow)"
+  },
+  "variants": ["slime1", "slime2", "slime3"]
+}
